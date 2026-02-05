@@ -28,8 +28,5 @@ public class Problem {
     public String getType() {
         return type.toString();
     }
-
-    public void setType(ProblemType type) {
-        this.type = type;
-    }
+    
 }
