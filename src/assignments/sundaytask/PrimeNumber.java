@@ -14,8 +14,7 @@ public class PrimeNumber {
              
        int remainder = number % counter; 
             if(remainder ==0){
-               /// if()
-                    
+
                 System.out.println("this is not  prime number");
                 break;
             
